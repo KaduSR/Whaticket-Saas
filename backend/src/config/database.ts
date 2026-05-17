@@ -12,5 +12,11 @@ module.exports = {
   database: process.env.DB_NAME,
   username: process.env.DB_USER,
   password: process.env.DB_PASS,
-  logging: process.env.DB_DEBUG === "true"
+  logging: process.env.DB_DEBUG === "true",
+  dialectOptions: process.env.DB_SSL === "true" ? {
+    ssl: {
+      require: true,
+      rejectUnauthorized: false
+    }
+  } : {}
 };

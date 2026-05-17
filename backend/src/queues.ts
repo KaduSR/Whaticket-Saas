@@ -35,6 +35,14 @@ const connection = process.env.REDIS_URI || "";
 const limiterMax = process.env.REDIS_OPT_LIMITER_MAX || 1;
 const limiterDuration = process.env.REDIS_OPT_LIMITER_DURATION || 3000;
 
+const redisConnection = {
+  redis: {
+    tls: {
+      rejectUnauthorized: false
+    }
+  }
+};
+
 interface ProcessCampaignData {
   id: number;
   delay: number;
@@ -53,24 +61,26 @@ interface DispatchCampaignData {
   contactListItemId: number;
 }
 
-export const userMonitor = new BullQueue("UserMonitor", connection);
+export const userMonitor = new BullQueue("UserMonitor", connection, redisConnection);
 
-export const queueMonitor = new BullQueue("QueueMonitor", connection);
+export const queueMonitor = new BullQueue("QueueMonitor", connection, redisConnection);
 
 export const messageQueue = new BullQueue("MessageQueue", connection, {
+  ...redisConnection,
   limiter: {
     max: limiterMax as number,
     duration: limiterDuration as number
   }
 });
 
-export const scheduleMonitor = new BullQueue("ScheduleMonitor", connection);
+export const scheduleMonitor = new BullQueue("ScheduleMonitor", connection, redisConnection);
 export const sendScheduledMessages = new BullQueue(
   "SendSacheduledMessages",
-  connection
+  connection,
+  redisConnection
 );
 
-export const campaignQueue = new BullQueue("CampaignQueue", connection);
+export const campaignQueue = new BullQueue("CampaignQueue", connection, redisConnection);
 
 async function handleSendMessage(job) {
   try {
