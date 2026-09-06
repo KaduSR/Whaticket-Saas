@@ -1,57 +1,93 @@
+# Whaticket SaaS 💳
 
-<h1>Whaticket Saas</h1>
+> Infraestrutura SaaS multi-tenant para Whaticket · Multi-tenant SaaS infrastructure for Whaticket
 
-<h3>Instalação</h3>
+---
 
-<p>Ubuntu 20.04</p>
-<p>Debian 11</p>
+## 🇧🇷 Português
 
-<code>apt update && apt upgrade -y && apt install sudo git -y && sudo rm -rf Whaticket-Saas-Completo && sudo git clone https://github.com/andrew890074/Whaticket-Saas-Completo.git && cd Whaticket-Saas-Completo && sudo chmod +x ./automatizaai && ./automatizaai</code><br />
-&nbsp;</p>
+Infraestrutura completa para implantação de **Whaticket** em ambiente **multi-tenant SaaS**, com deploy automatizado em VPS. Distribui múltiplas instâncias de Whaticket para diferentes clientes com isolamento e gestão centralizada.
 
-<h3>Whatsapp Suporte: +55 (51) 99705-8551<h3>
+### ✨ Funcionalidades
+- Deploy automatizado em VPS (Ubuntu/Debian)
+- Ambiente multi-tenant com isolamento
+- Gestão central de instâncias
+- Scripts de automação para atualizações
+- Monitoramento de saúde das instâncias
 
-<h3>Seja um revendedor desse sistema chame no Whatsapp: +55 (21) 95915-5530<h3>
+### 🛠 Stack
+- **Deploy:** Shell Script, Docker
+- **SO:** Ubuntu 20.04+, Debian 11+
+- **Reverse Proxy:** Nginx
+- **Banco:** MySQL/MariaDB
+- **WhatsApp:** API oficial / Gateway
 
-<br/>
+### 🚀 Instalação
+```bash
+# Ubuntu 20.04 / Debian 11
+apt update && apt upgrade -y
+apt install sudo git -y
+rm -rf Whaticket-Saas
+git clone https://github.com/KaduSR/Whaticket-Saas.git
+cd Whaticket-Saas
+chmod +x ./automatizaai
+./automatizaai
+```
 
-## Principais Funcionalidades
+### 📋 Pré-requisitos
+- VPS com Ubuntu 20.04+ ou Debian 11+
+- Acesso root ou sudo
+- Conta na WhatsApp Business API ou gateway
 
-- 🔊 <strong>Transcrever Áudios:<strong> Converta áudios recebidos em texto.<br><br>
-- 🌟 <strong>Atendimento Organizado:<strong> Adicione vários atendentes e defina por setores para uma gestão organizada.<br><br>
-- 📲 <strong>Adicionar Participantes:<strong> Integre novos participantes facilmente em conversas existentes.<br><br>
-- 📢 <strong>Campanhas Personalizadas:<strong> Crie campanhas com agendamento e utilize variáveis para comunicações personalizadas.<br><br>
-- 🗓️ <strong>Agendamento Recorrente:<strong> Automatize o envio de mensagens agendadas por contatos.<br><br>
-- 🤖 <strong>Chatbot Inteligente:<strong> Configure seu chatbot por setor para respostas automatizadas.<br><br>
-- 📁 <strong>Envio de Arquivos:<strong> Compartilhe imagens, vídeos, documentos e áudios de forma prática.<br><br>
-- 📈 <strong>Gerenciamento de Leads:<strong> Capture leads automaticamente ao receberem contato.<br><br>
-- ✉️ <strong>Mensagens Rápidas:<strong> Crie mensagens pré-configuradas para respostas ágeis.<br><br>
-- 🏷️ <strong>Tags Personalizadas:<strong> Adicione tags para um melhor gerenciamento e organização.<br><br>
-- 💼 <strong>Integração Financeira: Integre com<strong> sistemas de gestão financeira para uma visão completa.<br><br>
-- 🏢 <strong>Gerenciamento Empresarial:<strong> Cadastre múltiplas empresas para uma gestão ampla.<br><br>
+---
 
-## Funcionalidades Via Api
+## 🇺🇸 English
 
-- Enviar Mensagens ✅
-- Criar Empresas ✅
-- Criar Contatos ✅
-- Listar Contatos ✅
-- Atualizar Contatos ✅
-- Excluir Contatos ✅
-- Criar Tags ✅
-- Listar Tags ✅
-- Excluir Tags ✅
-- Criar Agendamento ✅
-- Listar Agendamento ✅
-- Excluir Agendamento ✅
+Complete infrastructure for deploying **Whaticket** in a **multi-tenant SaaS** environment, with automated VPS deployment. Distributes multiple Whaticket instances for different clients with isolation and centralized management.
 
+### ✨ Features
+- Automated VPS deployment (Ubuntu/Debian)
+- Multi-tenant environment with isolation
+- Central instance management
+- Automation scripts for updates
+- Instance health monitoring
 
-<h1>Demonstração</h1>
+### 🛠 Stack
+- **Deploy:** Shell Script, Docker
+- **OS:** Ubuntu 20.04+, Debian 11+
+- **Reverse Proxy:** Nginx
+- **Database:** MySQL/MariaDB
+- **WhatsApp:** Official API / Gateway
 
-![GIF](demonstração/transcrição.gif)
+### 🚀 Installation
+```bash
+# Ubuntu 20.04 / Debian 11
+apt update && apt upgrade -y
+apt install sudo git -y
+rm -rf Whaticket-Saas
+git clone https://github.com/KaduSR/Whaticket-Saas.git
+cd Whaticket-Saas
+chmod +x ./automatizaai
+./automatizaai
+```
 
-![GIF](demonstração/video1.gif)
+### 📋 Requirements
+- VPS with Ubuntu 20.04+ or Debian 11+
+- Root or sudo access
+- WhatsApp Business API account or gateway
 
-![GIF](demonstração/api.gif)
+---
 
-![GIF](demonstração/video2.gif)
+<div align="center">
+
+[![Shell](https://img.shields.io/badge/Shell-Script-ECECEC?style=for-the-badge&logo=terminal&logoColor=black)](https://www.shellscript.sh/)
+[![Docker](https://img.shields.io/badge/Docker-2579C2?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
+[![Ubuntu](https://img.shields.io/badge/Ubuntu-20.04-E9762B?style=for-the-badge&logo=ubuntu&logoColor=white)](https://ubuntu.com/)
+[![Debian](https://img.shields.io/badge/Debian-11-87CFAD?style=for-the-badge&logo=debian&logoColor=white)](https://www.debian.org/)
+[![Nginx](https://img.shields.io/badge/Nginx-1.24-009639?style=for-the-badge&logo=nginx&logoColor=white)](https://nginx.org/)
+
+</div>
+
+---
+
+📞 **Support:** KaduSR
